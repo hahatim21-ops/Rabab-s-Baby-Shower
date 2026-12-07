@@ -1,2 +1,5 @@
 .vercel
 CLAUDE_CODE_PROMPT.md
+
+.vercel
+.env*
