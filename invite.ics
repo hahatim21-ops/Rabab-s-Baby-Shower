@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Baby in Bloom//Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:baby-in-bloom-20270109@rabab-mansoorali
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Rabab & Mansoorali's Baby in Bloom — Majlis & Mithi Shitabi
+DESCRIPTION:Majlis & Mithi Shitabi\, followed by Lunch. Hosted by the Dhorajiwalas. RSVP +91 98208 63063
+LOCATION:1-33-220/10\, 3rd floor\, Shabbir Manzil\, Lalamiya Basti\, RTC Colony\, Trimulgherry\, Secunderabad - 500015
+END:VEVENT
+END:VCALENDAR
